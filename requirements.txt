@@ -1,0 +1,28 @@
+# Core ML and Data Libraries
+torch>=2.0.0
+torchvision>=0.15.0
+torchaudio>=2.0.0
+transformers>=4.30.0
+datasets>=2.12.0
+
+# Quantization and Efficiency
+bitsandbytes>=0.41.0
+accelerate>=0.20.0
+peft>=0.4.0
+
+# Utility and Analysis
+codecarbon>=2.2.0
+psutil>=5.9.0
+scikit-learn>=1.2.0
+matplotlib>=3.7.0
+seaborn>=0.12.0
+statsmodels>=0.14.0
+plotly>=5.14.0
+
+# Notebook and Formatting
+nbformat>=5.9.0
+
+# Additional Dependencies
+numpy>=1.24.0
+pandas>=2.0.0
+tqdm>=4.65.0
